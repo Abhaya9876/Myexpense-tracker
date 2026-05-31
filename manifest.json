@@ -2,7 +2,7 @@
   "name": "My Expense Tracker",
   "short_name": "Expense",
   "description": "Personal expense tracker app",
-  "start_url": "/index.html",
+  "start_url": "/Myexpense-tracker/index.html",
   "display": "standalone",
   "background_color": "#0a0a0f",
   "theme_color": "#f59e0b",
